@@ -1,13 +1,12 @@
-# float
 The **float** datatype is a floating-point datatype that stores decimal numbers.
 
-**float**s can be automatically converted into [int](docs_int.md)s when necesarry, and the same goes the other way around.
+**float**s can be automatically converted into [int](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/float)s when necessary, and the same goes the other way around.
 
-***Note: The seperation of `int`s and `float`s only happened in version 0.8.4***
+***Note: The separation of `int`s and `float`s only happened in version 0.8.4***
 
 ## Operators
 
-### [`float`](docs_float.md) + addition
+### [`float`](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) + addition
 * Adds the two **float**s together.\
  Example:
  ````js
@@ -19,7 +18,7 @@ The **float** datatype is a floating-point datatype that stores decimal numbers.
 
 ---
 
-### [`float`](docs_float.md) - subtraction
+### [`float`](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) - subtraction
 * Subtracts the right **float** from the left **float**.\
  Example:
  ````js
@@ -31,7 +30,7 @@ The **float** datatype is a floating-point datatype that stores decimal numbers.
 
 ---
 
-### [`float`](docs_float.md) * multiplication
+### [`float`](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) * multiplication
 * Multiplies the two **float**s.\
  Example:
  ````js
@@ -43,7 +42,7 @@ The **float** datatype is a floating-point datatype that stores decimal numbers.
 
 ---
 
-### [`float`](docs_float.md) / division
+### [`float`](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) / division
 * Divides the left **float** by the right **float**.\
 
  Example:
