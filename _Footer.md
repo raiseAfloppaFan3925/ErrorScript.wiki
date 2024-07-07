@@ -1,5 +1,6 @@
 ---
 
+Footer
 ````python
 from github import wiki
 from github import Footer
