@@ -56,19 +56,22 @@ Build A Custom Scripting Language in TypeScript - Introduction to Interpreters &
            │   same as regular operators with the left operand being the variable and the right being the value, which means 'x += 1' is the same as
            │   'x = x + 1'.
            │
-           ├── Version 0.9 (Future)
+           ├── Version 1.0 (Future) [Compatibility Breaking]
+           │   │
+           │   └── Version 1.0 was originally intended to be v0.9, however a major compatibility-breaking switch to TypeScript warranted the next version
+           │       being a major version. Version 0.8.4 will still be kept in the GitHub repository, but versions 1.0 and up will use TypeScript.
            │
            ├── Global Native Functions
            │   │
-           │   Global native functions are a planned feature in v0.9, the first of them to be implemented will be 'print' and 'println'.
+           │   Global native functions are a planned feature in v1.0, the first of them to be implemented will be 'print' and 'println'.
            │
            ├── Member functions
            │   │
-           │   Member functions are a planned feature in v0.9, the first to be implemented will be 'string.reverse()'.
+           │   Member functions are a planned feature in v1.0, the first to be implemented will be 'string.reverse()'.
            │
            ├── Code-Frontend interaction
            │   │
-           │   Another planned feature in v0.9 is code evaluation via string similar to Python's 'eval' and 'exec' methods. Some new native functions
+           │   Another planned feature in v1.0 is code evaluation via string similar to Python's 'eval' and 'exec' methods. Some new native functions
            │   relating to this will be 'get_tokens' and 'get_AST'.
            │
            ├── Conditionals
