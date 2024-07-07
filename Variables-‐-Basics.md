@@ -1,4 +1,4 @@
-Variables are very important parts of programming, and this section is here to teach you how to use them in ErrorScript.
+Variables are very important parts of programming, and this section is here to cover the basics of using variables.
 
 ## Variable Declaration
 To create, or more formally, declare, a variable, you can use the following syntax.
@@ -7,7 +7,7 @@ let my_variable = 0
 ````
 Let's break this down.
 
-To declare a variable, you first start off with a `let` or `const` keyword, then add a space, then add the name of your variable like this.
+To declare a variable, you first start off with a `let` or `const` keyword, then add a space, then add the name of your variable like this. Variables declared with the `const` keyword are called 'constants' as their values are permanent 
 ````javascript
 let your_variable_name
 ````
