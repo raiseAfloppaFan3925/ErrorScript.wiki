@@ -1,4 +1,3 @@
-# bool
 The **bool** type is for boolean values like `true` and `false`.
 
 ## Operators
