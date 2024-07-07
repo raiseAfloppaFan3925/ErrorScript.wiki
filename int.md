@@ -7,7 +7,7 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ## Operators
 
-### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) + addition
+### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/int) + addition
 * Adds the two numbers together.\
  **Note: If the other side is a [float](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float), then the result is a float.**
 
@@ -25,7 +25,7 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ---
 
-### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) - subtraction
+### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/int) - subtraction
 * Subtracts the right number from the left number.\
 **Note: If the other side is a [float](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float), then the result is a float.**
  Example:
@@ -38,7 +38,7 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ---
 
-### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) * multiplication
+### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/int) * multiplication
 * Multiplies the two **int**s.\
 **Note: If the other side is a [float](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float), then the result is a float.**
  Example:
@@ -51,7 +51,7 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ---
 
-### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float) / division
+### [`int`](github.com/raiseAfloppaFan3925/ErrorScript/wiki/int) / division
 * Divides the left number by the right number.\
  **Note: If the right side is also an int, division will result in integer division happening. Integer division takes the quotient and floors it.**
 
