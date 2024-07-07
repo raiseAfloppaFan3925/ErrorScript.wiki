@@ -9,14 +9,14 @@ print( x + y ) // Prints '15.141592653589793'
 ## Operations
 Operations in ErrorScript are the same as operations in other languages, the future supported operators are listed below.
 
-| Operator                    | Alternate Syntax | Name           |
-| --------------------------- | ---------------- | -----------    |
-| `+`                         |                  | Addition       |
-| `-`                         |                  | Subtraction    |
-| `*`                         |                  | Multiplication |
-| `/`                         |                  | Division       |
-| `%`                         |                  | Modulus/Modulo |
-| `==`                        |                  | Is equal to    |
-| `!=`                        | `not`            | Not equal to   |
-| `\|\|`                      | `or`             |                |
-| `&&`                        | `and`            | And            |
+| Operator     | Syntax              | Alternate Syntax         | Name           |
+| ------------ | ------------------- | ------------------------ | -----------    |
+| `+`          | `a + b`             |                          | Addition       |
+| `-`          | `a - b`             |                          | Subtraction    |
+| `*`          | `a * b`             |                          | Multiplication |
+| `/`          | `a / b`             |                          | Division       |
+| `%`          | `a % b`             |                          | Modulus/Modulo |
+| `==`         | `true == true`      |                          | Is equal to    |
+| `!=`         | `true != false`     | (cond only) `not true`   | Not equal to   |
+| `\|\|`       | `true \|\| false`   | `true or false`          |                |
+| `&&`         | `true && true`      | `true and true`          | And            |
