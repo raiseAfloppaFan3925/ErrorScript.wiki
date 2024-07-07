@@ -9,14 +9,8 @@ footer = Footer( footer_text )
 wiki.footer = footer
 ````
 
-````json
-{
-    "node_type" : "Program",
-    "body" : [
-    {
-        "node_type" : "Comment",
-        "content" : "🐈"
-    }
-    ]
-}
+````ruby
+def footer()
+    print( 'footer' )
+end
 ````
