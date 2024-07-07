@@ -20,10 +20,12 @@ Build A Custom Scripting Language in TypeScript (https://www.youtube.com/playlis
        │   ErrorScript v2 also added the '.err' file extension. It was originally planned to be '.es' but JavaScript/ECMAScript already has the '.es'
        │   file extension.
        │
-       └── ErrorScript COMPILED
+       └── ErrorScript COMPILED (Current)
            │
            Description - ErrorScript COMPILED is the current version of ErrorScript. Despite its name though, it is neither compiled nor made in a
            compiled language.
+           │
+           ├ Version 0.8.4
            │
            ├── C#/JavaScript-styled comments
            │   │
@@ -44,7 +46,27 @@ Build A Custom Scripting Language in TypeScript (https://www.youtube.com/playlis
            │   │
            │   The GitHub repository was created during ErrorScript COMPILED's early development, before it was even ready for release.
            │
-           └── Documentation
+           ├── Documentation
+           │   │
+           │   ErrorScript COMPILED also introduced the documentation/wiki for anyone who wants to use it.
+           │
+           ├── In-place Binary Operators
+           │   │
+           │   In-place binary operators are regular operators that modify the value of a variable, like 'x += 1'. Binary operators behave the same as
+           │   regular operators with the left operand being the variable and the right being the value, which means 'x += 1' is the same as 'x = x + 1'
+           │
+           ├── Version 0.9 (Future)
+           │
+           ├── Global Native Functions
+           │   │
+           │   Global native functions are a planned feature in v0.9, the first of them to be implemented will be 'print' and 'println'.
+           │
+           ├── Member functions
+           │   │
+           │   Member functions are a planned feature in v0.9, the first to be implemented will be 'string.reverse()'.
+           │
+           └── Code-Frontend interaction
                │
-               ErrorScript COMPILED also introduced the documentation/wiki for anyone who wants to use it.
+               Another planned feature in v0.9 is code evaluation via string similar to Python's 'eval' and 'exec' methods. Some new native functions
+               relating to this will be 'get_tokens' and 'get_AST'.
 ````
