@@ -1,4 +1,3 @@
-# int
 The **int** datatype is an integer datatype that stores whole numbers.
 
 **int**s can be automatically converted into [float](github.com/raiseAfloppaFan3925/ErrorScript/wiki/float)s when necessary, and the same goes the other way around.
