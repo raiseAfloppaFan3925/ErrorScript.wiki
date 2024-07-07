@@ -8,3 +8,15 @@ footer_text = file.read()
 footer = Footer( footer_text )
 wiki.footer = footer
 ````
+
+````json
+{
+    "node_type" : "Program",
+    "body" : [
+    {
+        "node_type" : "Comment",
+        "content" : "🐈"
+    }
+    ]
+}
+````
