@@ -19,4 +19,4 @@ Operations in ErrorScript are the same as operations in other languages, the fut
 | `==`                        |                  | Is equal to    |
 | `!=`                        | `not`            | Not equal to   |
 | `\|\|`                      | `or`             |                |
-| `&&'                        | `and`            | And            |
+| `&&`                        | `and`            | And            |
