@@ -52,8 +52,9 @@ Build A Custom Scripting Language in TypeScript (https://www.youtube.com/playlis
            │
            ├── In-place Binary Operators
            │   │
-           │   In-place binary operators are regular operators that modify the value of a variable, like 'x += 1'. Binary operators behave the same as
-           │   regular operators with the left operand being the variable and the right being the value, which means 'x += 1' is the same as 'x = x + 1'
+           │   In-place binary operators are regular operators that modify the value of a variable, like 'x += 1'. In-place binary operators behave the
+           │   same as regular operators with the left operand being the variable and the right being the value, which means 'x += 1' is the same as
+           │   'x = x + 1'.
            │
            ├── Version 0.9 (Future)
            │
@@ -65,8 +66,17 @@ Build A Custom Scripting Language in TypeScript (https://www.youtube.com/playlis
            │   │
            │   Member functions are a planned feature in v0.9, the first to be implemented will be 'string.reverse()'.
            │
-           └── Code-Frontend interaction
+           ├── Code-Frontend interaction
+           │   │
+           │   Another planned feature in v0.9 is code evaluation via string similar to Python's 'eval' and 'exec' methods. Some new native functions
+           │   relating to this will be 'get_tokens' and 'get_AST'.
+           │
+           ├── Conditionals
+           │   │
+           │   Conditionals are expressions that evaluate to a boolean. An example of a conditional is 'Hello' != 'World'.
+           │
+           └── Ternary Operator
                │
-               Another planned feature in v0.9 is code evaluation via string similar to Python's 'eval' and 'exec' methods. Some new native functions
-               relating to this will be 'get_tokens' and 'get_AST'.
+               The addition of the ternary operator will lead us one step closer to having 'if-else's. Unlike Python where the ternary operator is
+               'if' and 'else', ErrorScript will have an approach similar to that of C# using 'condition ? true_value : false_value'.
 ````
