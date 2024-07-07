@@ -1,6 +1,6 @@
 The **float** datatype is a floating-point datatype that stores decimal numbers.
 
-**float**s can be automatically converted into [int](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/float)s when necessary, and the same goes the other way around.
+**float**s can be automatically converted into [int](https://github.com/raiseAfloppaFan3925/ErrorScript/wiki/int)s when necessary, and the same goes the other way around.
 
 ***Note: The separation of `int`s and `float`s only happened in version 0.8.4***
 
