@@ -1,5 +1,5 @@
-> `Links`
->> [`Main Page`](github.com/raiseAfloppaFan3925/ErrorScript/wiki)\
->> `Variant Types`
->>> [`float`](github.com/raiseAfloppaFan3925/ErrorScript/float)
->>> [`int`](github.com/raiseAfloppaFan3925/ErrorScript/int)
+````python
+from placeholder import hello_world
+
+hello_world() # Prints 'Hello, World!'
+````
