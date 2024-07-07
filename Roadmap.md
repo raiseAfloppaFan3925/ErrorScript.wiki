@@ -1,5 +1,5 @@
 ````
-Build A Custom Scripting Language in TypeScript (https://www.youtube.com/playlist?list=PL_2VhOvlMk4UHGqYCLWc6GO8FaPl8fQTh)
+Build A Custom Scripting Language in TypeScript - Introduction to Interpreters & Compilers (https://www.youtube.com/playlist?list=PL_2VhOvlMk4UHGqYCLWc6GO8FaPl8fQTh)
 │
 └── ErrorScript v1 (Deleted)
     │
