@@ -1,15 +1,15 @@
 # int
 The **int** datatype is an integer datatype that stores whole numbers.
 
-**int**s can be automatically converted into [float](docs_float.md)s when necesarry, and the same goes the other way around.
+**int**s can be automatically converted into [float]s when necesarry, and the same goes the other way around.
 
 ***Note: The seperation of `int`s and `float`s only happened in version 0.8.4***
 
 ## Operators
 
-### [`int`](docs_int.md) + addition
+### [`int`] + addition
 * Adds the two numbers together.\
- **Note: If the other side is a [float](docs_float.md), then the result is a float.**
+ **Note: If the other side is a [float], then the result is a float.**
 
  Example:
  ````js
@@ -25,9 +25,9 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ---
 
-### [`int`](docs_int.md) - subtraction
+### [`int`] - subtraction
 * Subtracts the right number from the left number.\
-**Note: If the other side is a [float](docs_float.md), then the result is a float.**
+**Note: If the other side is a [float], then the result is a float.**
  Example:
  ````js
  let a = 200
@@ -38,7 +38,7 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ---
 
-### [`int`](docs_int.md) * multiplication
+### [`int`] * multiplication
 * Multiplies the two **int**s.\
 **Note: If the other side is a [float](docs_float.md), then the result is a float.**
  Example:
@@ -51,7 +51,7 @@ The **int** datatype is an integer datatype that stores whole numbers.
 
 ---
 
-### [`int`](docs_int.md) / division
+### [`int`] / division
 * Divides the left number by the right number.\
  **Note: If the right side is also an int, divison will result in integer division happening. Integer division takes the quotient and floors it.**
 
